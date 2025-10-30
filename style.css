@@ -1,0 +1,122 @@
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    margin: 10px;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+header {
+    background-color: #521c40;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    padding: 2rem 1rem;
+    border-bottom: 4px solid #b35ea3;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+header img {
+  width: 130px;
+  height: 130px;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease;
+}
+header img:hover {
+  transform: scale(1.05);
+}
+
+header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.3rem;
+}
+
+header h3 {
+  font-style: italic;
+  font-weight: normal;
+  margin-bottom: 1rem;
+  color: #f5d6ee;
+}
+
+/* ===== SECCIONES ===== */
+section {
+  background-color: #fff;
+  margin: 20px auto;
+  padding: 20px 25px;
+  border-radius: 10px;
+  max-width: 800px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+  
+}
+
+section:hover {
+  transform: scale(1.01);
+}
+
+section h2 {
+  color: #ebe8ea;
+  border-bottom: 2px solid #b35ea3;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+    background-color: rgb(130, 130, 131);
+}
+
+section p, li {
+  font-size: 16px;
+  color: #444;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+  text-align: center;
+  background-color: #521c40;
+  color: #fff;
+  padding: 1rem 0;
+  font-size: 14px;
+  margin-top: 2rem;
+  border-top: 3px solid #b35ea3;
+}
+
+/* ===== ENLACES ===== */
+a {
+  color: #b35ea3;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #521c40;
+  text-decoration: underline;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  header img {
+    width: 100px;
+    height: 100px;
+  }
+
+  section {
+    width: 90%;
+    padding: 15px;
+  }
+
+  header h1 {
+    font-size: 1.4rem;
+  }
+
+  section p {
+    font-size: 15px;
+  }
+}
